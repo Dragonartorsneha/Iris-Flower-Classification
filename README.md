@@ -43,9 +43,4 @@ Target classes: Setosa, Versicolor, and Virginica.
 2. Install the required libraries.
 3. Open `Iris_flower.ipynb` in Jupyter Notebook.
 4. Run the cells in order.
-"""
 
-with open("README.md", "w", encoding="utf-8") as file:
-    file.write(readme)
-
-print("README.md created successfully!")
